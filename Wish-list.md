@@ -8,9 +8,11 @@ Welcome to the cldiff wiki!
     * Compute RCC-5 `>` vs. the usual `=` when B-taxon has no exact A-taxon MRCA match
     * Eliminate NCBI 'containers' without losing implicit disjointness claims (e.g. via ranks or via 'mutexes')
     * Quantified uncertainty (confidence in RCC-5 judgments)...
+    * Match even when the genus differs (if closely related, e.g. a sibling also matches in the same way, and unambiguous)
+    * Match even when there is a gender error (-us vs. -a)
 * Display
-    * Fix display of synonyms; maybe 3 columns: accepted A-taxon, synonym (or accepted) enabling match to B, accepted B-taxon
-    * Stop eliding repeated names; maybe put name comparison (`=`) in a separate column
+    * Fix display of synonyms; maybe 3 columns: accepted A-taxon, a name that's in both A and B that enables the match (it's either A or an A synonym, and also either B or a B synonym), accepted B-taxon
+    * Stop eliding repeated names with `=`; maybe put name comparison status (`=` vs. blank) in a separate column
     * Show B nesting level somehow?  Show A nesting better (indentation??)?  Deal with ranks better?  (NCBI ranks are not always consistent, sometimes not given at all)
     * Group A-taxon children according to their B-taxon parent, when an A-group is split into multiple B-groups
     * Maybe show all consistent RCC-5 options, as opposed to just suggesting one?  Hmm...
