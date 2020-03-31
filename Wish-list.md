@@ -1,4 +1,6 @@
-Welcome to the cldiff wiki!
+# Wish list for 'checklist diff' tool
+
+Please read [README](https://github.com/jar398/cldiff/blob/master/README.md) first
 
 * Documentation of method
 * Try out more taxonomic sources e.g. CoL, MSW 2/3/4
@@ -16,5 +18,7 @@ Welcome to the cldiff wiki!
     * Show B nesting level somehow?  Show A nesting better (indentation??)?  Deal with ranks better?  (NCBI ranks are not always consistent, sometimes not given at all)
     * Group A-taxon children according to their B-taxon parent, when an A-group is split into multiple B-groups
     * Maybe show all consistent RCC-5 options, as opposed to just suggesting one?  Hmm...
+    * Nice HTML output similar to Avibase checklist comparator
+    * Graphviz?  (that might be better done by separate fdownstream tools)
 * Questions
     * Is there a sensible way to distinguish 'wholly new' from, say, splitting?  Or to suggest to the user that either is a possibility for 'no match'?  (in the case of Genbank, we could look at the sequence records maybe, as a heuristic??)
