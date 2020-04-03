@@ -12,6 +12,7 @@ Please read [README](https://github.com/jar398/cldiff/blob/master/README.md) fir
     * Quantified uncertainty (confidence in RCC-5 judgments)...
     * Match even when the genus differs (if closely related, e.g. a sibling also matches in the same way, and unambiguous)
     * Match even when there is a gender error (-us vs. -a)
+    * Enlist genetic and occurrence data, and perhaps other data, in understanding TNUs and/or assigning data records to TNUs
 * Display
     * Fix display of synonyms; maybe 3 columns: accepted A-taxon, a name that's in both A and B that enables the match (it's either A or an A synonym, and also either B or a B synonym), accepted B-taxon
     * Stop eliding repeated names with `=`; maybe put name comparison status (`=` vs. blank) in a separate column
