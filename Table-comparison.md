@@ -4,6 +4,8 @@ to solve, which has to do with matching hierarchies.  But to match
 hierarchies, you have to match the tips of the trees, and the
 following is how I understand that subproblem.
 
+I'm looking mainly for conceptual help e.g. how to employ the idea of entropy or information content.
+
 Define table to be a pair <P, R> where:
 
  1. P is a smallish finite set of 'properties',
