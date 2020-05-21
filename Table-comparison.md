@@ -112,3 +112,11 @@ This problem makes me think of Crosscat
 this is a problem that requires heavy-duty statistical inference, (a) using 'industrial' methods on small data sets would be interesting, and (b) to
 estimate certain parameters, it might be helpful to take some small
 samples.
+
+-----
+
+Cameron Freer suggests the following reading:
+
+ * John Malmaud.  [Extracting Entities and Relations from Web Tables Using a
+Non-parametric Generative Model](https://www.cs.ubc.ca/~murphyk/Papers/baylearn.pdf).
+ * Tamara Broderick. [Variational Bayes for Merging Noisy Databases](https://arxiv.org/abs/1410.4792).
