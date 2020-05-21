@@ -115,6 +115,8 @@ samples.
 
 -----
 
+Timothy Danford suggests looking at the [record matching literature](https://en.wikipedia.org/wiki/Record_linkage).
+
 Cameron Freer suggests the following reading:
 
  * John Malmaud.  [Extracting Entities and Relations from Web Tables Using a
