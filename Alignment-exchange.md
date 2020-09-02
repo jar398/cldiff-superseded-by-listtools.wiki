@@ -173,15 +173,15 @@ some kind of precedent.
 ## Source designators
 
 It is certainly helpful if when looking at an alignment we have some
-information about the source that is more useful than "taxonomy 1".  But we don't want to replicate all that information
-on every mention of a source - if it is a bibliographic reference, for example, the text could be long and difficult to compare.
+information about the sources that is more useful than "taxonomy 1".  But we don't want to replicate all that information
+(maybe author, title, year, URL) on every mention of a source - if it is a bibliographic reference, for example, the text could be long and difficult to compare.
 This implies that we need a table mapping local source labels (which could just be letters A, B or numbers 1, 2)
 to the block of information that we have about the source and that, ideally, allows someone to track it down.
 
 I think the TNC IG is working on this problem but it requires some review.  As a stopgap one can do what many people do anyhow, which
 is to just make a table with a column for local id and a column for free text describing the source (essentially what the Euler/X format does).
 
-Of course this commits us to having multiple data tables in our alignment; thus the call for DwCA and tooling for it.  This may be awkward for some programmers to understand and implement.
+Of course this commits us to having multiple data tables in our alignment artifact; thus the call for DwCA and tooling for it.  This may be awkward for some programmers to understand and implement - but then so would be any other solution.
 
 ## Representing disjointness
 
