@@ -167,7 +167,7 @@ It usually goes without saying that we are to interpret nodes N1, N2, ... Nk as 
 
 This pattern is not difficult to represent in RCC-5, but any representation will suffer from either of two problems: either
 
- - a number of articulations that is quadratic in k, expressing all (k-1)(k-2)/2 disjointness relationships between the children, or
+ - a number of articulations that is quadratic in k, expressing all k(k-1)/2 disjointness relationships between the children, or
  - the introduction of arbitrary nodes to create a tree spanning N1, N2, ... Nk, with disjointness between the new nodes as a hack to reduce the number of articulations from quadratic to linear
 
 These are both unpleasant.  DwC of course uses 'rank' to express mutual disjointness (we hope).  In the absence of ranks (e.g. in Newick format) we can assume that all children of a node N are disjoint.  The Euler/X format has an explicit way to write out mutually disjoint sets, quite separate from its general articulation syntax.  So we have in practice a number of ways to express mutually disjoint sets of more than two taxa without quadratic blowup.
