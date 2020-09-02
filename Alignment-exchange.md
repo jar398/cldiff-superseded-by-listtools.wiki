@@ -20,9 +20,9 @@ ASU BioKIC is internally using Euler/X format for interchange of
     [2005.Microcebus_griseorufus < 1993.Microcebus_murinus]
     ....
 
-A complete input to the reasoning tool consists of the two entities to be aligned (`taxonomy ...`), and an alignment i.e. a set of articulations (`articulation ...`).
-
-Atriya has also been using an XML format for alignment exchange.
+A complete input to the reasoning tool consists of the two entities 
+to be aligned (each starting `taxonomy ...`), and an alignment i.e. 
+a set of articulations (starting `articulation ...`).
 
 The biodiversity information formats ('standards') used by our broader community are mostly extensions of Darwin Core
 and its satellite vocabularies, embedded in tables represented as TSV
