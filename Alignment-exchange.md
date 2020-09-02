@@ -40,19 +40,19 @@ columns relevant to hierarchy specification.  Each row stands for one taxon (tax
 Multiple rows might stand for the same taxon (synonyms, either recognized as such or
 not).  Each row has a taxonID, a string locally unique
 within the data set for "identifying" a taxon in other rows in the
-taxon table as well as in other data tables.
+taxon table as well as in other data tables within the same data set.
 
-DwC columns relevant to hierarchy representation (i.e. taxon
-relationships within this data set) include
+DwC columns relevant to taxon
+relationships within this data set include
 
  - Columns for various ranks (genus, family, class etc.) - declaring
-   that this taxon concept is a subset of the indicated ancestor taxon.
+   that this taxon is a subset of the indicated ancestor taxon.
  - A `parentNameUsageId` column giving the taxon id of the smallest taxon
    properly containing this one.
  - An `acceptedNameUsageId` column giving the taxon id of another taxon
    of which this one is a synonym.  The target taxon is not
-   necessarily equivalent, but almost always either equivalent or one
-   that contains this one.  However
+   necessarily equivalent, but almost always either is equivalent to, or 
+   contains, the source taxon.
  - A `taxonRank` column.  I have a hypothesis that the meaning of a 'rank'
    is that two taxa with the same 'rank' must be either identical,
    synonymous, or disjoint.
@@ -160,3 +160,16 @@ I'm not sure how to evaluate these options so that they can be
 compared somewhat objectively.  At least one should go hunting for
 some kind of precedent.
 
+# Representing disjointness
+
+A typical structure in a taxonomy is an internal node N with child nodes N1, N2, ... Nk
+It usually goes without saying that we are to interpret nodes N1, N2, ... Nk as mutually disjoint taxa that are all properly contained in the taxon we interpret N to be.  If you believe my discussion of ranks above, we would cement these relationships by giving N1, N2, ... Nk all the same rank.
+
+This pattern is not difficult to represent in RCC-5, but any representation will suffer from either of two problems: either
+
+ - a number of articulations that is quadratic in k, expressing all (k-1)(k-2)/2 disjointness relationships between the children, or
+ - the introduction of arbitrary nodes to create a tree spanning N1, N2, ... Nk, with disjointness between the new nodes as a hack to reduce the number of articulations from quadratic to linear
+
+These are both unpleasant.  DwC of course uses 'rank' to express mutual disjointness (we hope).  In the absence of ranks (e.g. in Newick format) we can assume that all children of a node N are disjoint.  The Euler/X format has an explicit way to write out mutually disjoint sets, quite separate from its general articulation syntax.  So we have in practice a number of ways to express mutually disjoint sets of more than two taxa without quadratic blowup.
+
+I'm not recommending anything in particular here, just noting that any complete solution has to address this question somehow.  I do not see this in any of the TNC IG discussions, where the participants are probably assuming, without explicit recognition, that DwC takes care of this issue (which it does in practice, but does not according to specification).
