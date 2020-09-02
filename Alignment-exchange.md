@@ -172,4 +172,6 @@ This pattern is not difficult to represent in RCC-5, but any representation will
 
 These are both unpleasant.  DwC of course uses 'rank' to express mutual disjointness (we hope).  In the absence of ranks (e.g. in Newick format) we can assume that all children of a node N are disjoint.  The Euler/X format has an explicit way to write out mutually disjoint sets, quite separate from its general articulation syntax.  So we have in practice a number of ways to express mutually disjoint sets of more than two taxa without quadratic blowup.
 
+In general terms I think we need to talk about 'mutually disjoint sets' that are notationally characterized.  They might be unnamed (as in Euler/X), named globally (as in ranks), or named locally (I don't know of any system that does this but it makes sense to me).
+
 I'm not recommending anything in particular here, just noting that any complete solution has to address this question somehow.  I do not see this in any of the TNC IG discussions, where the participants are probably assuming, without explicit recognition, that DwC takes care of this issue (which it does in practice, but does not according to specification).
