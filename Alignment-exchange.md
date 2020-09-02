@@ -8,16 +8,26 @@ concepts compatible with global biodiversity information standards."
 Where we stand:
 
 ASU BioKIC is internally using Euler/X format for interchange of
-"concept relationships".  Nico posted a summary of this in the slack
-diff_tool channel on May 1.
+"concept relationships".  It looks something like this:
 
-Atriya has also been working on an XML format for alignment exchange.
+    taxonomy 2005 Groves_MSW3
+    (Microcebus Microcebus_berthae Microcebus_griseorufus Microcebus_murinus Microcebus_myoxinus Microcebus_ravelobensis Microcebus_rufus Microcebus_sambiranensis Microcebus_tavaratra)
+    (Mirza Mirza_coquereli)
+    taxonomy 1993 Groves_MSW2
+    (Microcebus Microcebus_coquereli Microcebus_murinus Microcebus_rufus)
+    articulation 2005-1993 Groves_MSW3-Groves_MSW2
+    [2005.Microcebus_berthae ! 1993.Microcebus]
+    [2005.Microcebus_griseorufus < 1993.Microcebus_murinus]
+    ....
 
-The Euler/X and XML formats do not use standard "formats and concepts".  Our
-biodiversity information standards are mostly extensions of Darwin Core
+A complete input to the reasoning tool consists of the two entities to be aligned (`taxonomy ...`), and an alignment i.e. a set of articulations (`articulation ...`).
+
+Atriya has also been using an XML format for alignment exchange.
+
+The biodiversity information formats ('standards') used by our broader community are mostly extensions of Darwin Core
 and its satellite vocabularies, embedded in tables represented as TSV
 or CSV and collected into Darwin Core Archive files (with RDF having limited traction).  In my opinion we
-should be aiming for DwCA form, not only because we have tools to
+should be aiming for [DwCA form](https://github.com/gbif/ipt/wiki/DwCAHowToGuide), not only because we have tools to
 process it, but because alignments as tables can be easily combined with or added to new
 versions of existing artifacts and data sets, such as GBIF checklists.
 
@@ -27,8 +37,8 @@ the problem would be challenging enough, and the central difficulties would be a
 "alignment".
 
 We can't interpret an alignment without also knowing relationships
-within a data set.  Almost always a data set's taxa form either a
-hierarachy or a flat list of disjoint taxa.  Relationships within and
+within the data sets.  Almost always a data set's taxa form either a
+hierarachy or a flat list of mutually disjoint taxa.  Relationships within and
 between taxa are collectively called "articulations".
 
 ## Community status quo
